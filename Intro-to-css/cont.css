@@ -1,0 +1,63 @@
+body{
+    background-color: white;
+}
+
+.Subscribe{
+    background-color: rgb(199, 30, 30);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+    vertical-align: top;
+}
+
+.Subscribe:hover{
+    opacity: 0.8;
+}
+
+.Subscribe:active{
+    opacity: 0.5;
+}
+
+.Join{
+border-color: rgb(47, 47, 214);
+color: rgb(47, 47, 214);
+border-radius: 3px;
+cursor: pointer;
+border-style: solid;
+border-width: 1px;
+margin-left: 8px;
+margin-right: 8px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    padding-left: 16px;
+    padding-right: 16px;
+
+transition: background-color 0.15s,
+color 0.15s;
+}
+
+.Join:hover{
+    background-color: rgb(47, 47, 214);
+    color: white;
+}
+
+.Tweet{
+    background-color: rgb(2, 158, 225);
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border: 2px;
+    border-radius: 18px;
+    border-style: bold;
+    font-weight: bold;
+    font-size: 15px;
+    vertical-align: top;
+}
